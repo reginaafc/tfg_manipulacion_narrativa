@@ -1,1 +1,36 @@
+```gitignore
+# Entornos virtuales y Python
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Secretos y claves de API
+.env
+.streamlit/secrets.toml
+*.key
+credentials.json
+
+# Datos crudos con restricciones de licencia y bases locales de anotación
+data/raw/*
+!data/raw/.gitkeep
+*.sqlite3
+label_studio.sqlite3
+
+# Pesos de modelos pesados entrenados (subir a Hugging Face Hub)
+models/
+checkpoints/
+results/
+wandb/
+*.bin
+*.safetensors
+*.pt
+*.ckpt
+
+# Sistema operativo y editores
+.DS_Store
+.vscode/
+.idea/
 
